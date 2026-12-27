@@ -1,0 +1,209 @@
+.cs-page {
+  font-family: var(--ch-font);
+  color: var(--ch-text);
+  padding-block: 1.5rem 3rem;
+}
+.cs-muted {
+  color: var(--ch-text-muted);
+}
+.cs-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+.cs-toolbar .form-select,
+.cs-toggle {
+  min-height: 2.75rem;
+}
+.cs-chip {
+  min-height: 2.5rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--ch-primary);
+  border-radius: 2rem;
+  background: var(--ch-bg);
+  color: var(--ch-primary);
+  overflow-wrap: anywhere;
+}
+
+.cs-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.cs-filters {
+  display: none;
+  padding: 1rem;
+  background: var(--ch-bg-alt);
+  border: 1px solid var(--ch-border);
+  border-radius: 0.75rem;
+}
+.cs-filters.cs-open-panel {
+  display: block;
+}
+.cs-legend {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.cs-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.25rem;
+}
+.cs-check input {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+/* Two native range inputs sharing one track; only the handles take pointer events */
+.cs-range {
+  position: relative;
+  height: 2.5rem;
+}
+.cs-track {
+  position: absolute;
+  top: calc(50% - 0.175rem);
+  left: 0;
+  right: 0;
+  height: 0.35rem;
+  border-radius: 1rem;
+  background: var(--ch-border);
+}
+.cs-track-active {
+  background: var(--ch-primary);
+}
+.cs-range input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: none;
+  appearance: none;
+  -webkit-appearance: none;
+  pointer-events: none;
+}
+.cs-range input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--ch-bg);
+  border-radius: 50%;
+  background: var(--ch-primary);
+  box-shadow: 0 0 0 1px var(--ch-primary);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.cs-range input::-moz-range-thumb {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--ch-bg);
+  border-radius: 50%;
+  background: var(--ch-primary);
+  box-shadow: 0 0 0 1px var(--ch-primary);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.cs-range input:focus-visible {
+  outline: none;
+}
+.cs-range input:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--ch-text);
+  outline-offset: 2px;
+}
+.cs-range input:focus-visible::-moz-range-thumb {
+  outline: 3px solid var(--ch-text);
+  outline-offset: 2px;
+}
+
+.cs-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.cs-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  background: var(--ch-bg);
+  color: var(--ch-text);
+  text-decoration: none;
+  border: 1px solid var(--ch-border);
+  border-radius: 0.75rem;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+.cs-card:hover,
+.cs-card:focus-visible {
+  color: var(--ch-text);
+  border-color: var(--ch-primary);
+  transform: translateY(-0.25rem);
+}
+.cs-card:focus-visible {
+  outline: 2px solid var(--ch-primary);
+  outline-offset: 2px;
+}
+.cs-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1rem;
+}
+.cs-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.cs-image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ch-bg-alt);
+  color: var(--ch-text-muted);
+}
+.cs-tag {
+  padding: 0.15rem 0.5rem;
+  font-size: 0.8rem;
+  background: var(--ch-bg-alt);
+  border: 1px solid var(--ch-border);
+  border-radius: 0.375rem;
+}
+.cs-star {
+  color: var(--ch-warning);
+}
+.cs-open {
+  margin-top: 0.75rem;
+  color: var(--ch-primary);
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .cs-layout {
+    grid-template-columns: 13rem minmax(0, 1fr);
+  }
+  .cs-filters {
+    display: block;
+  }
+  .cs-toggle {
+    display: none;
+  }
+  .cs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .cs-layout {
+    grid-template-columns: 16rem minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .cs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  }
+}

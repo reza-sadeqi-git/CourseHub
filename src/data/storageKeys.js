@@ -1,0 +1,8 @@
+export const USERS_KEY = 'coursehub_users'
+export const COURSES_KEY = 'coursehub_courses'
+export const INSTRUCTORS_KEY = 'coursehub_instructors'
+export const CATEGORIES_KEY = 'coursehub_categories'
+export const RESERVATIONS_KEY = 'coursehub_reservations'
+export const TRANSACTIONS_KEY = 'coursehub_transactions'
+export const REVIEWS_KEY = 'coursehub_reviews'
+export const CURRENT_USER_ID_KEY = 'coursehub_current_user_id'

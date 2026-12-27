@@ -1,0 +1,87 @@
+.ch-home .ch-home-search {
+  padding: clamp(2rem, 7vw, 5rem) clamp(1rem, 5vw, 3rem);
+  border-radius: 1rem;
+  color: #fff;
+  background:
+    linear-gradient(rgb(15 23 42 / 0.6), rgb(15 23 42 / 0.6)),
+    url('/images/search.webp') center / cover,
+    #1e3a8a;
+}
+.ch-hero-title {
+  font-weight: 700;
+}
+.ch-home .cs-page > h1,
+.cs-page > h1,
+.cr-page > h1,
+.up-page > h1 {
+  padding: 2.5rem 1.5rem;
+  border-radius: 1rem;
+  color: #fff;
+  background: linear-gradient(rgb(15 23 42 / 0.6), rgb(15 23 42 / 0.6)), #1e3a8a;
+}
+.ch-home-categories .ch-home-tile,
+[aria-labelledby='quick-title'] .ch-home-card {
+  min-height: 8rem;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  background-color: #1e3a8a;
+}
+.ch-home-categories a.ch-home-tile:hover,
+[aria-labelledby='quick-title'] a.ch-home-card:hover,
+.ch-home-categories a.ch-home-tile:focus-visible,
+[aria-labelledby='quick-title'] a.ch-home-card:focus-visible {
+  color: #fff;
+}
+[aria-labelledby='quick-title'] small {
+  color: #e2e8f0;
+}
+.ch-home-categories .ch-home-tile:nth-child(1) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.55), rgb(15 23 42 / 0.55)), url('/images/programming.webp');
+}
+.ch-home-categories .ch-home-tile:nth-child(2) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.55), rgb(15 23 42 / 0.55)), url('/images/design.webp');
+}
+.ch-home-categories .ch-home-tile:nth-child(3) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.55), rgb(15 23 42 / 0.55)), url('/images/marketing.webp');
+}
+.ch-home-categories .ch-home-tile:nth-child(4) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.55), rgb(15 23 42 / 0.55)), url('/images/business.webp');
+}
+[aria-labelledby='quick-title'] .ch-home-card:nth-child(1) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.6), rgb(15 23 42 / 0.6)), url('/images/quick-1.webp');
+}
+[aria-labelledby='quick-title'] .ch-home-card:nth-child(2) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.6), rgb(15 23 42 / 0.6)), url('/images/quick-2.webp');
+}
+[aria-labelledby='quick-title'] .ch-home-card:nth-child(3) {
+  background-image:
+    linear-gradient(rgb(15 23 42 / 0.6), rgb(15 23 42 / 0.6)), url('/images/quick-3.webp');
+}
+main[data-page='login'],
+main[data-page='signup'] {
+  background:
+    linear-gradient(rgb(15 23 42 / 0.55), rgb(15 23 42 / 0.55)),
+    url('/images/auth.webp') center / cover,
+    #1e3a8a;
+}
+main[data-page='login'] .col-12,
+main[data-page='signup'] .col-12 {
+  padding: 2rem;
+  border-radius: 1rem;
+  background: var(--ch-bg);
+}
+.ch-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+  border-radius: 0.5rem;
+}
